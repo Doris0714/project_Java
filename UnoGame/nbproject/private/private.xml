@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Project%20Java/UnoGame/src/client/LoginFrame.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/model/Player.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/model/Deck.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/client/ClientConnection.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/client/GameFrame.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/server/GameServer.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/main/Main.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/database/DBConnection.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/database/UserDAO.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/model/Card.java</file>
+            <file>file:/D:/Project%20Java/UnoGame/src/server/ClientHandler.java</file>
+        </group>
+    </open-files>
+</project-private>
